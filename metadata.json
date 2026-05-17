@@ -1,0 +1,6 @@
+{
+  "name": "GoldX Gym ERP",
+  "description": "Enterprise-grade, offline-first gym management system with premium Gold's Gym inspired design, featuring member tracking, payments, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

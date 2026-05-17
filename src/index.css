@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-gold: #D4AF37;
+  --color-gold-hover: #B8962E;
+  --color-gym-black: #0A0A0A;
+  --color-gym-gray: #141414;
+  --color-gym-red: #C41E3A;
+  --color-gym-red-hover: #A31830;
+}
+
+@layer base {
+  body {
+    @apply bg-gym-black text-white font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-tight uppercase;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply bg-gold hover:bg-gold-hover text-black font-bold py-2 px-6 rounded transition-all active:scale-95 uppercase tracking-wider text-xs flex items-center gap-2;
+  }
+  
+  .btn-red {
+    @apply bg-gym-red hover:bg-gym-red-hover text-white font-bold py-2 px-6 rounded transition-all active:scale-95 uppercase tracking-widest text-xs flex items-center gap-2;
+  }
+  
+  .btn-outline {
+    @apply border border-gold/30 text-gold hover:bg-gold/10 font-bold py-2 px-6 rounded transition-all active:scale-95 uppercase tracking-wider text-xs;
+  }
+  
+  .card-premium {
+    @apply bg-gym-gray border border-gold/10 rounded-xl p-5 shadow-2xl;
+  }
+  
+  .input-premium {
+    @apply bg-black border border-gold/30 rounded-full px-5 py-2 text-sm focus:border-gold outline-hidden transition-all text-white placeholder:text-white/20;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-gym-black;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-gold/20 rounded-full hover:bg-gold/40 transition-all;
+}
